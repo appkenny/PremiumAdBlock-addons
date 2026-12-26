@@ -1,0 +1,45 @@
+{
+  "premiumAdBlockAddOn": 1,
+  "id": "guardian-18plus",
+  "name": "18+ 守門員",
+  "version": "1.0.1",
+  "description": "擋成人網站，並過濾搜尋結果",
+  "note": "無法過濾 X、Reddit、Telegram 等 App 裡的內容。改用其他 VPN 或瀏覽器的加密 DNS，或移除 PremiumAdBlock，仍可繞過。",
+  "updateUrl": "https://raw.githubusercontent.com/appkenny/PremiumAdBlock-addons/main/guardian-18plus.json",
+  "blockReason": "ADULT",
+  "list": {
+    "title": "成人網站清單",
+    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt",
+    "minDomains": 10000
+  },
+  "blockedDomains": ["use-application-dns.net"],
+  "options": [
+    {
+      "id": "safe-search",
+      "title": "強制安全搜尋",
+      "description": "Google、Bing、DuckDuckGo 固定過濾成人結果",
+      "default": true,
+      "aliases": {
+        "www.google.*": "forcesafesearch.google.com",
+        "www.bing.com": "strict.bing.com",
+        "edgeservices.bing.com": "strict.bing.com",
+        "duckduckgo.com": "safe.duckduckgo.com",
+        "www.duckduckgo.com": "safe.duckduckgo.com",
+        "start.duckduckgo.com": "safe.duckduckgo.com"
+      }
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube 嚴格篩選",
+      "description": "隱藏可能不適合的影片，也會隱藏留言",
+      "default": true,
+      "aliases": {
+        "www.youtube.com": "restrict.youtube.com",
+        "m.youtube.com": "restrict.youtube.com",
+        "www.youtube-nocookie.com": "restrict.youtube.com",
+        "youtube.googleapis.com": "restrict.youtube.com",
+        "youtubei.googleapis.com": "restrict.youtube.com"
+      }
+    }
+  ]
+}
