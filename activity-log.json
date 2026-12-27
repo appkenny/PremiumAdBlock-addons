@@ -1,0 +1,10 @@
+{
+  "premiumAdBlockAddOn": 3,
+  "id": "activity-log",
+  "name": "背景活動與攔截紀錄",
+  "version": "1.1.0",
+  "description": "找出背景偷偷運作的 App 並讓它休眠，保存攔截統計與紀錄",
+  "note": "紀錄只存在這支手機，不會上傳，也不會放進備份檔。關閉後停止記錄，移除外掛會刪除所有紀錄。需要 Android 10 以上才能分辨是哪個 App。",
+  "updateUrl": "https://raw.githubusercontent.com/appkenny/PremiumAdBlock-addons/main/activity-log.json",
+  "feature": "activity-log"
+}

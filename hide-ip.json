@@ -2,7 +2,7 @@
   "premiumAdBlockAddOn": 3,
   "id": "hide-ip",
   "name": "隱藏 IP",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "所有流量經過 WireGuard 伺服器，廣告照擋",
   "note": "網站仍能用帳號、Cookie 和裝置特徵認出您，VPN 服務也看得到您連到哪些網站。部分銀行或影音 App 可能拒絕 VPN。",
   "feature": "hide-ip",
