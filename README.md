@@ -5,6 +5,7 @@ PremiumAdBlock 的外掛檔。App 每天最多檢查一次這裡的版本，有�
 | 檔案 | 用途 |
 | --- | --- |
 | [`guardian-18plus.json`](guardian-18plus.json) | 18+ 守門員：擋成人網站，並過濾搜尋結果 |
-| [`hide-ip.json`](hide-ip.json) | 隱藏 IP：所有流量經過 WireGuard 伺服器，廣告照擋 |
+| [`hide-ip.pab`](hide-ip.pab) | 隱藏 IP：流量經過 WireGuard 伺服器，廣告照擋。要匯入的是這個檔案 |
+| [`hide-ip.json`](hide-ip.json) | 隱藏 IP 的版本資訊，供 App 檢查更新 |
 
-外掛檔只有規則與設定，不含程式碼。請勿把 WireGuard 設定檔（`.conf`）放到這裡，裡面有私鑰。
+`.json` 只有規則與設定，不含程式碼。`.pab` 含連線程式，App 會核對簽章，不符就拒絕。需要 PremiumAdBlock v5.10.0 以上。請勿把 WireGuard 設定檔（`.conf`）放到這裡，裡面有私鑰。
